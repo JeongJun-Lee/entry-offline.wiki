@@ -31,7 +31,7 @@
 * For Win: `npm install -g yarn`
 
 
-* For Mac: Xocode Command Line Tools
+* For Mac: Xcode Command Line Tools
 * For Win(With admin privilege):  `choco install python visualstudio2022-workload-vctools -y`
 
 > For more information, refer to https://github.com/nodejs/node-gyp#installation
